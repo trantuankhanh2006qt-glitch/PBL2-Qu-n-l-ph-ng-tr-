@@ -1,0 +1,4 @@
+P101|1|2500000|DaThue|A|12 Nguyen Van Linh, Da Nang|4|2500|0|0|3500|15000|1
+P102|1|2400000|DaThue|A|12 Nguyen Van Linh, Da Nang|2|1850|1000|50|3500|15000|1
+P103|1|2000000|BaoTri|A|12 Nguyen Van Linh, Da Nang|2|2000|0|0|3500|15000|1
+P301|3|2500000|DaThue|B|144 Nguyen Luong Bang ,Da Nang|2|2000|0|0|3500|15000|1

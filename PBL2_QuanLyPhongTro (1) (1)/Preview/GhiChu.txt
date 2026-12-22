@@ -1,0 +1,3 @@
+Actual Win32 UI screenshots captured under Wine 8 on Linux.
+Font fallback/window decorations may differ from Windows 10/11.
+Screenshots use test copies; the packaged demo Data remains unchanged.
